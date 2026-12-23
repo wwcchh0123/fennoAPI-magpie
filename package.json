@@ -1,0 +1,28 @@
+{
+  "name": "fennoapi-magpie",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wwcchh0123/fennoAPI-magpie.git"
+  },
+  "description": "FennoAPI provider for Magpie and OpenCode with per-key model discovery and Magpie usage cards",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./opencode2.mjs"
+  },
+  "files": ["index.mjs", "opencode2.mjs", "src/"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["fennoapi", "magpie", "magpie-plugin", "opencode", "opencode-plugin"],
+  "license": "LGPL-3.0-or-later",
+  "magpie": {
+    "name": "FennoAPI",
+    "icon": "https://api.fenno.ai/branding/standard/icon.webp",
+    "summary": {
+      "zh": "粘贴 FennoAPI 密钥，自动加载可用模型，查看余额和订阅额度。",
+      "en": "Connect a FennoAPI key to discover available models and track your balance and plan usage."
+    }
+  }
+}
